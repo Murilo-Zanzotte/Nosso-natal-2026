@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Natal 2026 🧡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="musica-natal" loop>
+    <source src="assets/musicas/natal-instrumental.mp3" type="audio/mpeg">
+</audio>
+
+<button id="controle-musica" class="controle-musica">
+    🎵 Ligar música
+</button>
+
+    <div class="luzes-topo">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="festao festao-esquerda">❧ ✦ ❄ ✦ ❧</div>
+    <div class="festao festao-direita">❧ ✦ ❄ ✦ ❧</div>
+
+    <div class="neve" id="neve" aria-hidden="true"></div>
+
+    <div class="trenó-natal" aria-hidden="true">
+        🦌🦌 🛷🎅
+    </div>
+
+    <div class="ceu">
+        <span class="estrela">✦</span>
+        <span class="estrela">✧</span>
+        <span class="estrela">✦</span>
+        <span class="estrela">✧</span>
+        <span class="estrela">✦</span>
+        <span class="estrela">✧</span>
+    </div>
+
+    <main class="pagina-natal">
+
+        <header class="cabecalho">
+            <p class="pequeno-titulo">NOSSO CANTINHO ESPECIAL</p>
+            <h1>Nosso Natal</h1>
+            <p class="frase">A magia nunca foi embora...</p>
+            <div class="enfeite">❄ ✦ ❄</div>
+        </header>
+
+        <section class="cena-natal">
+
+            <!-- PRESENTES CLICÁVEIS -->
+
+            <button class="presente presente-1" data-presente="0"
+                aria-label="Abrir presente">
+                🎁
+            </button>
+
+            <button class="presente presente-2" data-presente="1"
+                aria-label="Abrir presente">
+                🎁
+            </button>
+
+            <button class="presente presente-3" data-presente="2"
+                aria-label="Abrir presente">
+                🎁
+            </button>
+
+            <!-- ÁRVORE DE NATAL -->
+
+            <div class="arvore-container">
+                <img
+                    src="assets/imagens/arvore-natal.png"
+                    alt="Nossa árvore de Natal"
+                    class="arvore-imagem"
+                >
+            </div>
+
+            <!-- CARTAS ESPECIAIS -->
+
+            <section class="area-cartas" id="area-cartas">
+
+                <div class="titulo-cartas">
+                    <span>✦ ❄ ✦</span>
+                    <h2>Uma mensagem especial espera por vocês...</h2>
+                    <p>Duas cartas, três corações, uma família.</p>
+                </div>
+
+                <div class="cartas-container">
+
+                    <button class="carta-familia" data-carta="suelle">
+                        <img
+                            src="assets/imagens/cartasuelle.jpg"
+                            alt="Carta especial para Suelle"
+                        >
+                        <span>Carta da Suelle</span>
+                    </button>
+
+                    <button class="carta-familia" data-carta="ruan">
+                        <img
+                            src="assets/imagens/cartaruan.jpg"
+                            alt="Carta especial para Ruan"
+                        >
+                        <span>Carta do Ruan</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- CARTA DA SUELLE -->
+<div class="modal-carta" id="modal-carta-suelle">
+    <div class="conteudo-carta">
+        <button class="fechar-carta" data-fechar-carta>&times;</button>
+
+        <h2>Para minha Suelle 🧡</h2>
+
+        <div class="texto-carta">
+            <p><div class="texto-carta">
+    <p>Meu desejo pro Papai Noel é que todos os natais possamos estar juntos, se amando e saudáveis.</p>
+
+    <p>Eu desejo criar todo ano uma tradição nova com você, desejo criança correndo pela casa e comida gostosa em nossa mesa sempre.</p>
+
+    <p>Quero mais 59 natais com você, por mais simples que seja, que seja com você!</p>
+
+    <p>Eu te amo muito, meu amor.</p>
+</div></p>
+        </div>
+
+        <p class="assinatura-carta">Com todo o meu amor, Murilo Zanzotte 🧡</p>
+    </div>
+</div>
+
+<!-- CARTA DO RUAN -->
+<div class="modal-carta" id="modal-carta-ruan">
+    <div class="conteudo-carta">
+        <button class="fechar-carta" data-fechar-carta>&times;</button>
+
+        <h2>Para meu Ruan 🧡</h2>
+
+        <div class="texto-carta">
+            <p><div class="texto-carta">
+    <p>Espero que o Papai Noel tenha te feito muito feliz esse ano, porém o que for do meu alcance sempre vou fazer por você, desde brinquedos bons à um carinho nas costas que você tanto gosta.</p>
+
+    <p>O meu desejo pro Papai Noel é que você cresça bem, e eu sempre vou estar do seu lado pra tudo.</p>
+
+    <p>Eu te amo muito, meu filho!</p>
+</div></p>
+        </div>
+
+        <p class="assinatura-carta">Com todo o meu amor, Murilo Zanzotte 🧡</p>
+    </div>
+</div>
+
+<!-- MENSAGEM FINAL -->
+<div class="mensagem-final" id="mensagem-final">
+    <div class="mensagem-final-conteudo">
+        <span class="estrela-final">✦ ❄ ✦</span>
+
+        <h2>Nosso maior presente 🧡</h2>
+
+        <p>
+            O melhor presente de todos é ter vocês comigo.
+            Que esse seja apenas um dos muitos Natais
+            que ainda vamos viver juntos.
+        </p>
+
+        <h3>Feliz Natal, meus picaretas! 🧡</h3>
+
+        <span class="estrela-final">✦ 🎄 ✦</span>
+        
+        <button id="fechar-mensagem-final" class="botao-voltar">
+    Voltar ao nosso Natal 🎄
+</button>
+    </div>
+</div>
+
+            <!-- CHÃO E DECORAÇÕES -->
+
+            <div class="chao-natal"></div>
+
+            <div class="decoracao decoracao-esquerda">❄</div>
+            <div class="decoracao decoracao-direita">✦</div>
+
+        </section>
+
+        <!-- CONVITE -->
+
+        <section class="convite">
+            <p>Existem presentes que não cabem em caixas...</p>
+
+            <p class="convite-destaque">
+                Escolha um presentinho e descubra uma surpresa 🧡
+            </p>
+        </section>
+
+        <!-- RODAPÉ -->
+
+        <footer>
+            <p>Feito com amor para nossa família</p>
+            <span>Murilo • Suelle • Ruan</span>
+        </footer>
+
+    </main>
+
+    <!-- MODAL DO ÁLBUM DE NATAL -->
+
+    <div class="modal" id="modal-presente">
+
+        <div class="modal-conteudo album-conteudo">
+
+            <button class="fechar-modal" id="fechar-modal"
+                aria-label="Fechar">×</button>
+
+            <div class="album-decoracao-topo">
+                ✦ ❄ ✦ NOSSO ÁLBUM DE NATAL ✦ ❄ ✦
+            </div>
+
+            <div class="album-corpo">
+
+                <!-- FOTO DA ESQUERDA -->
+
+                <figure class="foto-moldura">
+                    <div class="foto-acabamento">
+                        <img
+                            id="foto-esquerda"
+                            src="assets/imagens/foto-presente-1a.jpg"
+                            alt="Uma lembrança especial da nossa família"
+                        >
+                    </div>
+
+                    <figcaption>Uma lembrança nossa 🧡</figcaption>
+                </figure>
+
+                <!-- MENSAGEM CENTRAL -->
+
+                <div class="mensagem-central">
+                    <div class="presente-central">🎁</div>
+
+                    <h2 id="titulo-presente">Uma surpresa!</h2>
+
+                    <p id="mensagem-presente"></p>
+
+                    <div class="brilho-modal">✦ ✧ ✦</div>
+                </div>
+
+                <!-- FOTO DA DIREITA -->
+
+                <figure class="foto-moldura">
+                    <div class="foto-acabamento">
+                        <img
+                            id="foto-direita"
+                            src="assets/imagens/foto-presente-1b.jpg"
+                            alt="Outra lembrança especial da nossa família"
+                        >
+                    </div>
+
+                    <figcaption>Momentos para guardar ✨</figcaption>
+                </figure>
+
+            </div>
+
+            <div class="album-decoracao-rodape">
+                Feito com amor para nossa família
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
