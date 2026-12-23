@@ -14,20 +14,20 @@ const surpresas = [
     {
         titulo: "Um presente de amor 🧡",
         mensagem: "O melhor presente da vida não veio embrulhado. É ter vocês todos os dias ao lado, construindo a nossa família!",
-        foto1: "assets/imagens/foto-presente-1a.jpg",
-        foto2: "assets/imagens/foto-presente-1b.jpg"
+        foto1: "ativos/imagens/foto-presente-1a.jpg",
+        foto2: "ativos/imagens/foto-presente-1b.jpg"
     },
     {
         titulo: "Nossa família 🎄",
         mensagem: "Que nunca faltem motivos para estarmos juntos, abraços, união e muito amor na nossa família.",
-        foto1: "assets/imagens/foto-presente-2a.jpg",
-        foto2: "assets/imagens/foto-presente-2b.jpg"
+        foto1: "ativos/imagens/foto-presente-2a.jpg",
+        foto2: "ativos/imagens/foto-presente-2b.jpg"
     },
     {
         titulo: "A magia continua ✨",
         mensagem: "A magia do Natal não está apenas nas luzes ou nos presentes. Ela vive na nossa criança interior, e em cada momento que passamos juntos.",
-        foto1: "assets/imagens/foto-presente-3a.jpg",
-        foto2: "assets/imagens/foto-presente-3b.jpg"
+        foto1: "ativos/imagens/foto-presente-3a.jpg",
+        foto2: "ativos/imagens/foto-presente-3b.jpg"
     }
 ];
 
